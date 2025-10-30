@@ -1,0 +1,16 @@
+# Python 虛擬環境
+venv/
+.venv/
+env/
+
+# Python 快取檔案
+__pycache__/
+*.pyc
+
+# Streamlit 暫存資料
+# 這是 todos.py 儲存資料的檔案
+todos_data.json
+
+# 作業系統和編輯器檔案
+.DS_Store
+.vscode/
